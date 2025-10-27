@@ -1,0 +1,11 @@
+{
+    "java.project.referencedLibraries": [
+        "code/jars/*.jar",
+        "../../../../lib/*.jar",
+        "../../../../lib/jars/*.jar",
+        "../../../../../common/lib/*.jar"
+    ],
+    "java.project.sourcePaths": [
+        "code/source"
+    ]
+}
